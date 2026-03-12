@@ -1,0 +1,36 @@
+# ── Core framework ──
+streamlit==1.54.0
+python-dotenv==1.2.1
+
+# ── LangChain (installed versions) ──
+langchain==1.2.10
+langchain-core==1.2.14
+langchain-community==0.4.1
+langchain-openai==1.1.10
+langchain-text-splitters==1.1.1
+langgraph==1.0.9
+
+# ── Multi-model providers (install what you need) ──
+# OpenAI (required — also used for RAG embeddings)
+openai==2.21.0
+# langchain-anthropic
+# anthropic
+# Google Gemini — uncomment to use:
+    langchain-google-genai
+# google-generativeai
+
+# ── Vector stores & RAG ──
+faiss-cpu
+chromadb
+
+# ── PDF support ──
+pypdf
+reportlab
+
+# ── Data & utilities ──
+tiktoken==0.12.0
+pandas==2.3.3
+numpy==2.4.2
+pydantic==2.12.5
+tenacity==9.1.4
+requests==2.32.5

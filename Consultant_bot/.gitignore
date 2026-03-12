@@ -1,0 +1,67 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ==============================
+# Virtual Environment
+# ==============================
+.venv/
+env/
+venv/
+ENV/
+
+# ==============================
+# IDE / Editor Files
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==============================
+# OS Files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Python Packages / Cache
+# ==============================
+*.pyo
+*.pyd
+*.pyc
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# ==============================
+# Streamlit / Data / Secrets
+# ==============================
+.streamlit/
+*.db
+*.sqlite
+*.env
+.env.*
+
+# ==============================
+# Others
+# ==============================
+# If you have logs or local data
+logs/
+data/
